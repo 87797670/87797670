@@ -13,7 +13,7 @@ This site collects a bunch of info related to what I learn as I build and mainta
 ### Software
 
 - Talos (min ver 1.10.x to allow partitioning/sharing of the single NVMe drive for SYSTEM and DATA)
-- Kubernetes managed by Flux through a private Repo on GitHub
+- Kubernetes managed by Flux through a Repo on GitHub based on onedr0p/cluster-template
 - Longhorn for PVCs
 
 
