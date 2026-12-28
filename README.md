@@ -1,19 +1,22 @@
 ## Hello 👋
 
-This site collects a bunch of info related to what I learn as I build and maintain my HomeLab.
+This domain is used as my test setup on my homelab. What it is used for may change.
 
 ### Hardware
 
-- 1x CM4 in a KubeSail PiBox mini NAS with 2x SSDs
-- 2x <a href=“https://turing.com”>Turing Machines</a> TuringPi2
-- 8x <a href=“https://turing.com”>Turing Machines</a> RK1 SoM
-- 8x NVMe (one per RK1)
-- 4x SSD (connected to the Node 3 SATA controller on each TuringPi2)
+- 1x <a href=“https://turing.com”>Turing Machines</a> TuringPi2
+- 4x <a href=“https://turing.com”>Turing Machines</a> RK1 SoM
+- 4x NVMe (one per RK1)
+- 1x SSD (connected to the Node 3 SATA controller on the TuringPi2)
 
 ### Software
 
-- Talos (min ver 1.10.x to allow partitioning/sharing of the single NVMe drive for SYSTEM and DATA)
-- Kubernetes managed by Flux through a Repo on GitHub based on onedr0p/cluster-template
-- Longhorn for PVCs
+- Talos
+- Kubernetes managed by Flux through a Repo on GitHub
+- Slurm via Slinky
+- Shared storage using Ceph/NFS
+- Authentik for authentication
+- LiteLLM for small AI workloads
+- Custom written test for a billing solution that allows charging for compute, storage, and tokens
 
 
